@@ -1,0 +1,77 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #111;
+  color: white;
+}
+
+header {
+  text-align: center;
+  padding: 20px;
+  background: #000;
+}
+
+header h2 {
+  font-weight: normal;
+  font-size: 16px;
+  color: #aaa;
+}
+
+main {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.task_inp {
+  margin-bottom: 30px;
+}
+
+.task_inp input {
+  padding: 12px;
+  width: 250px;
+  border-radius: 6px;
+  border: none;
+  margin-right: 10px;
+}
+
+.task_inp button {
+  padding: 12px 20px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  background: #2e2eff;
+  color: white;
+}
+
+.container {
+  max-width: 400px;
+  margin: auto;
+}
+
+.task-item {
+  background: #222;
+  padding: 12px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 6px;
+}
+
+.task-item button {
+  background: red;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+#empty_msg {
+  color: #888;
+}
